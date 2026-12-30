@@ -2,11 +2,19 @@
 
 **[▶ Play in your browser · 在线试玩](https://jeffu0314.github.io/midnight-velocity/)**
 
-Race five AI drivers or take a solo practice run across eight original tracks. Switch between **Grip**, **Sport** and **Drift** to find your line through a downhill hairpin, an icy lakeside bend or a tropical downpour.
+Choose from six tunable cars and 21 original tracks. Race five AI drivers or practice solo without a time limit. Switch between **Grip**, **Sport** and **Drift** to find your line through a downhill hairpin, an icy lakeside bend or a tropical downpour.
 
-支持键盘、手柄和手机触控。想先熟悉车感，可以选 **晴海环线 · 抓地**。想试试一路漂下山，选 **秋名山 · 漂移**，在发夹弯前短点手刹，车尾滑出后逐渐补油。
+支持键盘、手柄和手机触控。点「全部赛道」或在车库按 `I`，可以按星级筛选、搜索和收藏地图。想先熟悉车感，可以选 **晴海环线 · 抓地**。想试试一路漂下山，选 **秋名山 · 漂移**，在发夹弯前短点手刹，车尾滑出后逐渐补油。
 
-## V10 · Monsoon Jungle 南洋暴雨
+## V19 · Typhoon Coast 台风海岸
+
+**★★★★★ · 8.425 km**　从渔港出发，顶着横风驶过赤潮大桥。穿出海蚀洞后，留意右侧越过护栏的巨浪。收油稳住方向，等雨刷扫开海水，前方就是灯塔。
+
+**直达巨浪**　在「台风海岸」的训练模式下点「巨浪试驾」，踩油门从 4.234 km 处出发。试驾会临时切到驾驶舱并开启自动雨刷。建议第一次以约 80 km/h 通过。按 `K` 重试，按 `C` 切换视角。
+
+**Quick start**　Select **台风海岸 → 训练模式 → 巨浪试驾** and accelerate to leave the cave. Watch the wave approach from the right. Ease off the throttle and hold your line while the wipers clear the windshield. For the full stage, choose **开始训练** in the garage.
+
+## Monsoon Jungle 南洋暴雨
 
 Select **南洋暴雨 → 训练模式 → 开始训练**. Use **C** if you need to switch to the cockpit, then press **J** to jump to the waterfall. Press **J** again for the aquaplaning drill. Try the same puddle twice, braking earlier on the second run.
 
@@ -37,12 +45,25 @@ Select **南洋暴雨 → 训练模式 → 开始训练**. Use **C** if you need
 | --- | ---: | --- |
 | Harumi Bay · 晴海环线 | 2 × 2.930 km | 海岸长弯，适合练习制动点 |
 | Shinjuku Loop · 新宿夜环 | 2 × 3.343 km | 雨夜高架，湿滑路面 |
-| Akina Downhill · 秋名山 | 7.132 km | 连续下坡发夹弯 |
+| Akina Downhill · 秋名山 | 7.132 km | 暮色下坡、连续发夹弯与山下夜景 |
 | Shirakawa · 白川林道 | 4.841 km | 砂石、泥潭和积水 |
 | Snow Ridge · 雪见山 | 5.695 km | 雪山下坡，发夹弯与薄冰 |
 | Aurora Lake · 极光湖 | 2 × 2.563 km | 夜间环湖，冰面长弧 |
 | Redrock Canyon · 赤岩峡谷 | 8.982 km | 石拱、松沙和飞坡 |
 | Monsoon Jungle · 南洋暴雨 | 6.795 km | 雷暴、瀑布和河道横流 |
+| Neon Bay · 霓虹湾 | 9.886 km | 跨海直道与夜间车流 |
+| Lava Isle · 熔岩之岛 | 7.889 km | 黑沙、落石与熔岩瀑布 |
+| Apex Test · 极限测试场 | 12.285 km | 极速、制动和绕桩测试 |
+| Thousand Lakes · 千湖飞跃 | 5.958 km | 林间湖岸与九处飞坡 |
+| Aegean Edge · 爱琴悬崖 | 4.346 km | 临崖发夹弯与松散路肩 |
+| Quarry Descent · 巨石矿场 | 5.664 km | 矿坑、地下采掘大厅与出坑飞跃 |
+| Project Luna · 月面狂飙 | 10.670 km | 低重力跳跃、侧墙与电磁加速 |
+| Lost World · 地心失落城 | 5.641 km | 暗河、神殿石桥与天坑瀑布 |
+| Abyssal Highway · 深海穿越 | 8.273 km | 环绕沉船螺旋下潜与鲸群 |
+| Storm Chaser · 风暴追猎 | 7.980 km | 龙卷风、横风与洪水 |
+| Sands of Eternity · 沙海遗迹 | 8.430 km | 沙丘、陵墓与落石 |
+| Autumn's Embrace · 枫雨山谷 | 12.688 km | 秋雨、湿叶与湖边彩虹 |
+| Typhoon Coast · 台风海岸 | 8.425 km | 跨海大桥、巨浪越堤与日落渔港 |
 
 比赛为玩家与五名 AI 同场竞速。自由训练不限时，单程赛道抵达终点后自动回到起点。分段练习不会覆盖完整赛道的计时纪录。
 
