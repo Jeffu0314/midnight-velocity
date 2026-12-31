@@ -2,11 +2,23 @@
 
 **[▶ Play in your browser · 在线试玩](https://jeffu0314.github.io/midnight-velocity/)**
 
-Choose from six tunable cars and 21 original tracks. Race five AI drivers or practice solo without a time limit. Switch between **Grip**, **Sport** and **Drift** to find your line through a downhill hairpin, an icy lakeside bend or a tropical downpour.
+Choose from six tunable cars and 26 original tracks. Race five AI drivers or practice solo without a time limit. Switch between **Grip**, **Sport** and **Drift** to find your line through a downhill hairpin, an icy lakeside bend or a tropical downpour.
 
-支持键盘、手柄和手机触控。点「全部赛道」或在车库按 `I`，可以按星级筛选、搜索和收藏地图。想先熟悉车感，可以选 **晴海环线 · 抓地**。想试试一路漂下山，选 **秋名山 · 漂移**，在发夹弯前短点手刹，车尾滑出后逐渐补油。
+支持键盘、手柄和手机触控。点「赛道库」或在车库按 `I`，可以按星级筛选、搜索和收藏地图。想先熟悉车感，可以选 **晴海环线 · 抓地**。想试试一路漂下山，选 **秋名山 · 漂移**，在发夹弯前短点手刹，车尾滑出后逐渐补油。
 
-## V19 · Typhoon Coast 台风海岸
+## V28 · Garage & track library 车库与赛道库
+
+**Choose a route.** Browse the photo strip in the garage or press `I` to open the track library. Press `/` to search, then combine keywords with a star rating. Hover over a track to see its elevation profile. Click a card to take it back to the garage, or press `Shift + Enter` to drive it immediately.
+
+**快速选图**　在车库点「拉力」「公路」或「特别」，横滑赛道照片或用滚轮浏览。点爱心收藏常跑的图。「最近」记录实际发车的 8 条不同赛道。「随机」会从当前分类中另选一条。车库默认选中比赛模式，首次进入显示苏格兰高地，之后会定位到上次发车的赛道。
+
+**赛道详情**　点「赛道库」或按 `I`，试着搜「重庆 暴雨」或「高地 火车」。小屏可点照片左上角的信息图标查看路线和高低差。手柄按 View 打开赛道库，LB / RB 切换分类，Y 筛星级，X 收藏，A 选用，Start 直接发车。
+
+**苏格兰高地 · Highland Express**　选择「训练模式 → 铁道岔口」，在 4.2 km 处靠左与蒸汽列车并行，靠右走山谷公路。想看列车冲出隧道，可以从「并肩出洞」开始。
+
+**Settings · 设置**　Open settings in the garage or pause menu to adjust driving assists, controller response, graphics, camera effects and audio. 追车速度感、周边动态模糊和驾驶舱惯性都能在「镜头与速度感」里单独调整。
+
+## Typhoon Coast · 台风海岸
 
 **★★★★★ · 8.425 km**　从渔港出发，顶着横风驶过赤潮大桥。穿出海蚀洞后，留意右侧越过护栏的巨浪。收油稳住方向，等雨刷扫开海水，前方就是灯塔。
 
@@ -64,6 +76,11 @@ Select **南洋暴雨 → 训练模式 → 开始训练**. Use **C** if you need
 | Sands of Eternity · 沙海遗迹 | 8.430 km | 沙丘、陵墓与落石 |
 | Autumn's Embrace · 枫雨山谷 | 12.688 km | 秋雨、湿叶与湖边彩虹 |
 | Typhoon Coast · 台风海岸 | 8.425 km | 跨海大桥、巨浪越堤与日落渔港 |
+| Alpine Crossing · 阿尔卑斯穿越 | 11.109 km | 森林泥潭、湖谷、积雪与碎石山口 |
+| Paris / Dusk · 巴黎暮色 | 5.492 km | 雨后林荫道、凯旋门环岛与铁塔 |
+| Cyber Chongqing · 赛博重庆 | 8.623 km | 霓虹高架、螺旋下坡与山城夜景 |
+| Chongqing · 雾都重庆 | 7.894 km | 山雾转雷雨、老街与双层高架 |
+| Highland Express · 苏格兰高地 | 10.800 km | 蒸汽列车、铁路与山谷岔路 |
 
 比赛为玩家与五名 AI 同场竞速。自由训练不限时，单程赛道抵达终点后自动回到起点。分段练习不会覆盖完整赛道的计时纪录。
 
