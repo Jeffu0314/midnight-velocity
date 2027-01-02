@@ -2,15 +2,27 @@
 
 **[▶ Play in your browser · 在线试玩](https://jeffu0314.github.io/midnight-velocity/)**
 
-Choose from six tunable cars and 26 original tracks. Race five AI drivers or practice solo without a time limit. Switch between **Grip**, **Sport** and **Drift** to find your line through a downhill hairpin, an icy lakeside bend or a tropical downpour.
+Choose from six tunable cars and 27 original tracks. Race five AI drivers or practice solo without a time limit. Switch between **Grip**, **Sport** and **Drift** to find your line through a downhill hairpin, an icy lakeside bend or a tropical downpour.
 
 支持键盘、手柄和手机触控。点「赛道库」或在车库按 `I`，可以按星级筛选、搜索和收藏地图。想先熟悉车感，可以选 **晴海环线 · 抓地**。想试试一路漂下山，选 **秋名山 · 漂移**，在发夹弯前短点手刹，车尾滑出后逐渐补油。
 
-## V28 · Garage & track library 车库与赛道库
+## V42.1 · Neon Bay 霓虹湾
+
+**Midnight Run**　Race five rivals through two route splits and moving traffic. Try the elevated road on the left or take the tighter city shortcut on the right. After the bridge and spiral descent, choose between the undersea tunnel and the coast road.
+
+**第一次跑**　在车库选择「霓虹湾」，点赛道下方的车流按钮切换关闭、稀疏、标准或密集。建议先开 MV-27 跑标准车流。约 730 米处迎来第一次分岔，第二次在约 4.79 公里处。看小地图提前选线，左边是青色，右边是琥珀色。
+
+**V42.1 修正**　调整了起终点两侧的广告牌间距，修复文字重叠闪烁。弯道楼面和货柜码头附近的牌子也重新对齐了。
+
+## Tropical Mayhem II · 热带狂野 2.0
+
+**三圈越野**　从废弃机场出发，在河谷选山壁高线、浅滩近路或独木长桥。随着晴天转为暴雨，河水上涨，第一圈的近路到第三圈可能更慢。飞跃前先对准空中的环，落地后穿过机库冲线。想单独练习跳台，可以选「自由训练」探索场地。
+
+## Garage & track library · 车库与赛道库
 
 **Choose a route.** Browse the photo strip in the garage or press `I` to open the track library. Press `/` to search, then combine keywords with a star rating. Hover over a track to see its elevation profile. Click a card to take it back to the garage, or press `Shift + Enter` to drive it immediately.
 
-**快速选图**　在车库点「拉力」「公路」或「特别」，横滑赛道照片或用滚轮浏览。点爱心收藏常跑的图。「最近」记录实际发车的 8 条不同赛道。「随机」会从当前分类中另选一条。车库默认选中比赛模式，首次进入显示苏格兰高地，之后会定位到上次发车的赛道。
+**快速选图**　在车库点「拉力」「公路」或「特别」，横滑赛道照片或用滚轮浏览。点爱心收藏常跑的图。「最近」记录实际发车的 8 条不同赛道。「随机」会从当前分类中另选一条。车库默认选中比赛模式，首次进入显示晴海环线，之后会定位到上次发车的赛道。
 
 **赛道详情**　点「赛道库」或按 `I`，试着搜「重庆 暴雨」或「高地 火车」。小屏可点照片左上角的信息图标查看路线和高低差。手柄按 View 打开赛道库，LB / RB 切换分类，Y 筛星级，X 收藏，A 选用，Start 直接发车。
 
@@ -63,7 +75,7 @@ Select **南洋暴雨 → 训练模式 → 开始训练**. Use **C** if you need
 | Aurora Lake · 极光湖 | 2 × 2.563 km | 夜间环湖，冰面长弧 |
 | Redrock Canyon · 赤岩峡谷 | 8.982 km | 石拱、松沙和飞坡 |
 | Monsoon Jungle · 南洋暴雨 | 6.795 km | 雷暴、瀑布和河道横流 |
-| Neon Bay · 霓虹湾 | 9.886 km | 跨海直道与夜间车流 |
+| Neon Bay · 霓虹湾 | 11.865 km | 两处分岔、跨海大桥与可调车流 |
 | Lava Isle · 熔岩之岛 | 7.889 km | 黑沙、落石与熔岩瀑布 |
 | Apex Test · 极限测试场 | 12.285 km | 极速、制动和绕桩测试 |
 | Thousand Lakes · 千湖飞跃 | 5.958 km | 林间湖岸与九处飞坡 |
@@ -81,6 +93,7 @@ Select **南洋暴雨 → 训练模式 → 开始训练**. Use **C** if you need
 | Cyber Chongqing · 赛博重庆 | 8.623 km | 霓虹高架、螺旋下坡与山城夜景 |
 | Chongqing · 雾都重庆 | 7.894 km | 山雾转雷雨、老街与双层高架 |
 | Highland Express · 苏格兰高地 | 10.800 km | 蒸汽列车、铁路与山谷岔路 |
+| Tropical Mayhem II · 热带狂野 2.0 | 3 × 约 3.685 km | 雨林越野、三路分流与飞跃穿环 |
 
 比赛为玩家与五名 AI 同场竞速。自由训练不限时，单程赛道抵达终点后自动回到起点。分段练习不会覆盖完整赛道的计时纪录。
 
